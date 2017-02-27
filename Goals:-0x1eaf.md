@@ -54,9 +54,9 @@
 	* For starters it may done as a wrapper around AppKit, but it seems more reasonable to turn this around upon AppKit's deprecation…
 * XPC implementation
 	* All extensibility functionality requires this…
-* IDE implementation
+* Native UI (without depending on Qt/GTK)
+	* Will enable development of desktop environment(s) based on this stack.
+* IDE implementation?
 	* Clang-based
 	* Extensible via Xcode plugin API and (preferrably) via Sublime 3 plugin API (via XPC)
 	* Interface builder, view debugging etc.
-* Native UI (without depending on Qt/GTK)
-	* Will enable development of desktop environment(s) based on this stack.
