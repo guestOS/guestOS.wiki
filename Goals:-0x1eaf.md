@@ -21,7 +21,7 @@
 * Travis CI integration for all target platforms (Linux, FreeBSD, Windows), including pull request builds
 	* Will dramatically simplify the workflow
 * Downloadable and installable SDK
-	* Trying out the project should be as simple as downloading .dmg file and drag-and-dropping files to a symlink (~/Library/Application Support/Developer/Shared/Xcode/)
+	* Trying out the project should be as simple as downloading .dmg file and drag-and-dropping files to a symlink (~/Library/)
 	* Note: will still require cross linker from MacPorts/Brew and Vagrant + VirtualBox
 * Basic autolayout support based on [Cassowary](https://constraints.cs.washington.edu/cassowary/) (as the reference implementation itself)
 	* Using original Cassowary implementation (LGPL v2.1) as a dependency seems like a reasonable choice at the first stage, but most likely later it will need to be replaced with pure Objective-C implemetation
