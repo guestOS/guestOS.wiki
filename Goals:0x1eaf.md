@@ -1,5 +1,4 @@
-## Goals
-### Short-term goals (Lowering Entry Barriers)
+## Short-term goals (Lowering Entry Barriers)
 
 * SDK-based build system
 	* Porting applications should be no more complex than simply selecting an appropriate base SDK (e.g. Linux) 
@@ -35,7 +34,7 @@
 * Asset catalog support
 * Swift 3 support
 
-### Mid-term goals
+## Mid-term goals
 
 * Build support on Linux/FreeBSD: xcodebuild and ibtool implementation
 * XCTest implementation
@@ -46,7 +45,7 @@
 * NSLayoutManager implementation based on CoreText
 * Ensure [is this already done?] fully accellerated rendering (via OpenGL using appropriate abstractions: CoreGraphics, CoreAnimation etc)
 
-### Long-term goals
+## Long-term goals
 
 * Android support
 	* Handheld and embeded devices are dominating this world, so it's invitable… 
